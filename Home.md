@@ -1,1 +1,1 @@
-Welcome to the easyresume wiki!
+Welcome to the Simple Resume wiki!
